@@ -36,3 +36,7 @@ To start my career in the IT industry, improve my technical skills and contribut
 ## Education
 BCA Computer Application
 Passing Year: 2026-2027
+
+## Contact
+Email: anjalikarande1718@gmail.com
+Location: Pune, Maharashtra
