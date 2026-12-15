@@ -1,0 +1,23 @@
+My Technical Skills:
+
+1. Languages:
+   - HTML
+   - CSS
+   - JavaScript
+   - Python
+   - C, C++
+   - Java
+   - C#
+   - SQL
+
+2. Web Technologies:
+   - PHP
+   - MySQL
+   - Bootstrap
+
+3. Tools:
+   - GitHub
+   - VS Code
+
+4. Project:
+   - Fraud Transaction Detection and Analysis System
