@@ -35,4 +35,4 @@ To start my career in the IT industry, improve my technical skills and contribut
 
 ## Education
 BCA Computer Application
-Passing Year: 2025-2026
+Passing Year: 2026-2027
