@@ -2,13 +2,14 @@
 # My Portfolio
 
 ## About Me
-I am a BCA Computer Application graduate and IT fresher.
+I am a BCA Computer Application 3rd Year Studentand.
 I am interested in software development and web technologies.
 I am looking for an opportunity to start my career in IT.
 
 ## Technical Skills
 - HTML
-- CSS
+- CSs
+- Javascript 
 - Python
 - C
 - C++
