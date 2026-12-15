@@ -1,2 +1,38 @@
-# My-Portfolio-GitHub-
-My BCA portfolio showcasing my technical skills and projects.
+
+# My Portfolio
+
+## About Me
+I am a BCA Computer Application graduate and IT fresher.
+I am interested in software development and web technologies.
+I am looking for an opportunity to start my career in IT.
+
+## Technical Skills
+- HTML
+- CSS
+- Python
+- C
+- C++
+- Java
+- SQL
+- C#
+- ASP.NET MVC
+- Bootstrap
+
+## Academic Project
+
+### Fraud Transaction Detection and Analysis System
+
+A web-based project designed to identify and analyze potentially fraudulent transactions.
+
+**Technologies Used:**
+- HTML
+- CSS
+- PHP
+- MySQL
+
+## Career Objective
+To start my career in the IT industry, improve my technical skills and contribute to software development projects.
+
+## Education
+BCA Computer Application
+Passing Year: 2025-2026
